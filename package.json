@@ -1,6 +1,6 @@
 {
 	"name": "@trenskow/app",
-	"version": "0.9.135",
+	"version": "0.9.136",
 	"description": "A small HTTP router.",
 	"type": "module",
 	"main": "index.js",

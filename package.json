@@ -34,7 +34,7 @@
 		"supertest": "^7.3.2"
 	},
 	"dependencies": {
-		"@trenskow/api-error": "^2.5.95",
+		"@trenskow/api-error": "^2.5.96",
 		"@trenskow/caseit": "^1.4.37",
 		"@trenskow/units": "^0.2.75"
 	}
